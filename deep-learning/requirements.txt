@@ -1,0 +1,38 @@
+# Core ML Libraries
+torch==2.0.1
+pytorch-lightning==2.0.2
+numpy==1.24.3
+pandas==2.0.2
+scikit-learn==1.2.2
+
+# Data Processing
+category_encoders==2.6.1    # For categorical encoding
+feature-engine==1.6.1       # For feature processing
+pyarrow==12.0.1            # For parquet files
+joblib==1.2.0              # For model serialization
+
+# Distance Calculations & Geospatial
+geopy==2.3.0
+
+# Progress & Utilities
+tqdm==4.65.0
+warnings>=0.1.0            # Added for warning management
+
+# Visualization & Analysis
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# Development Environment
+jupyter==1.0.0
+ipython==8.14.0
+ipykernel>=6.0.0           # Added for notebook kernel support
+
+# Experiment Tracking
+wandb==0.15.4              # For experiment logging
+
+# GPU Support (install via conda)
+# cudatoolkit  # Version should match local CUDA
+
+# Testing (added)
+pytest>=7.0.0              # For unit testing
+pytest-cov>=4.0.0          # For coverage reports

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (too large for git)
+*.parquet
+*.csv
+data/*.csv
+data/*.parquet
+data/processed/
+
+# Model checkpoints
+*.ckpt
+*.pth
+model/
+checkpoints/
+
+# Outputs
+recommendation_results.csv
+passed_recommendations.txt
+failed_recommendations.txt
+all_condos_evaluation.txt
+significant_price_diff.txt
+false_positives.csv
+confusion_matrix.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Secrets
+.env
+*.key
